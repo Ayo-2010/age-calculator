@@ -2,6 +2,14 @@
 
 An exact age calculator that turns your birth date into years, months, days and lifetime totals.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Exact age in years, months and days, with correct leap year handling
